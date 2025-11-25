@@ -49,7 +49,7 @@ const ThemeGenerator: React.FC<ThemeGeneratorProps> = ({ onThemeGenerated, curre
           onChange={(e) => setPrompt(e.target.value)}
           placeholder="e.g., 'Cyberpunk Neon', 'Candy Land', 'Forest'"
           className="flex-1 px-4 py-2 rounded-lg bg-black/20 border border-white/10 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-opacity-50 transition-all"
-          style={{ '--tw-ring-color': currentTheme.snakeColor } as React.CSSProperties}
+          style={{ '--tw-ring-color': currentTheme.snakeColor } as React.CSSProperties & Record<string, any>}
           disabled={loading}
         />
         <button
