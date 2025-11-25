@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Snake AI",
+  "description": "A classic Snake game featuring AI-powered theme generation using Google Gemini. Customize your game board with natural language prompts.",
+  "requestFramePermissions": []
+}
